@@ -6,7 +6,16 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		C44B7AD1302D835C001D6796 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = C44B7AD0302D835C001D6796 /* README.md */; };
+		C44B7AD2302D835C001D6796 /* LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = C44B7ACE302D835C001D6796 /* LICENSE.txt */; };
+		C44B7AD3302D835C001D6796 /* SampleCode.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = C44B7ACC302D835C001D6796 /* SampleCode.xcconfig */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		C44B7ACC302D835C001D6796 /* SampleCode.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = SampleCode.xcconfig; sourceTree = "<group>"; };
+		C44B7ACE302D835C001D6796 /* LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE.txt; sourceTree = "<group>"; };
+		C44B7AD0302D835C001D6796 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		C4B158EA302C009400C975F8 /* Scrumdinger.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Scrumdinger.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -29,11 +38,30 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		C44B7ACD302D835C001D6796 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				C44B7ACC302D835C001D6796 /* SampleCode.xcconfig */,
+			);
+			path = Configuration;
+			sourceTree = "<group>";
+		};
+		C44B7ACF302D835C001D6796 /* LICENSE */ = {
+			isa = PBXGroup;
+			children = (
+				C44B7ACE302D835C001D6796 /* LICENSE.txt */,
+			);
+			path = LICENSE;
+			sourceTree = "<group>";
+		};
 		C4B158E1302C009400C975F8 = {
 			isa = PBXGroup;
 			children = (
 				C4B158EC302C009400C975F8 /* Scrumdinger */,
 				C4B158EB302C009400C975F8 /* Products */,
+				C44B7ACD302D835C001D6796 /* Configuration */,
+				C44B7ACF302D835C001D6796 /* LICENSE */,
+				C44B7AD0302D835C001D6796 /* README.md */,
 			);
 			sourceTree = "<group>";
 		};
@@ -109,6 +137,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C44B7AD1302D835C001D6796 /* README.md in Resources */,
+				C44B7AD2302D835C001D6796 /* LICENSE.txt in Resources */,
+				C44B7AD3302D835C001D6796 /* SampleCode.xcconfig in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
